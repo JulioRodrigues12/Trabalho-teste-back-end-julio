@@ -1,10 +1,9 @@
 {
   "name": "trabalho",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test":"jest"
   },
   "keywords": [],
   "author": "",
@@ -12,5 +11,19 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielvalmeida91/trabalho-testes-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/danielvalmeida91/trabalho-testes-backend/issues"
+  },
+  "homepage": "https://github.com/danielvalmeida91/trabalho-testes-backend#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
   }
 }
